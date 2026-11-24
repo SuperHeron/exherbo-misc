@@ -54,6 +54,8 @@ DEPENDENCIES="
 
 UPSTREAM_DOCUMENTATION="http://www.gramps-project.org/wiki/index.php?title=User_manual"
 
+RESTRICT="test" # Needs X or Wayland
+
 DEFAULT_SRC_CONFIGURE_PARAMS=( --disable-mime-install )
 
 src_install() {
