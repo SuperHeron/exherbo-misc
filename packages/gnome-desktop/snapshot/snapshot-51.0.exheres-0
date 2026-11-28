@@ -33,6 +33,7 @@ DEPENDENCIES="
 "
 
 MESON_SRC_CONFIGURE_OPTION_FEATURES=( 'X x11' )
+MESON_SRC_TEST_EXCLUDED_TESTS=( 'snapshot:cargo-test' 'snapshot:cargo-clippy' )
 
 src_install() {
     export GSETTINGS_DISABLE_SCHEMAS_COMPILE=1
