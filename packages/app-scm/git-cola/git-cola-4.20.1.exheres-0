@@ -20,10 +20,8 @@ RESTRICT="test"
 
 DEPENDENCIES="
     build+run:
-        dev-scm/git[>=2.2.0]
         dev-python/QtPy[>=2.0.0][python_abis:*(-)?]
-    test:
-        dev-python/pytest-flake8[python_abis:*(-)?]
+        dev-scm/git[>=2.2.0]
     suggestion:
         dev-python/Send2Trash[python_abis:*(-)?]
 "
