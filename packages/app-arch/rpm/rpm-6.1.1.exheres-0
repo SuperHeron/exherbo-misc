@@ -2,6 +2,7 @@
 # Copyright 2010 Timothy Redaelli <timothy@redaelli.eu>
 # Distributed under the terms of the GNU General Public License v2
 
+require github [ user='rpm-software-management' release="${PNV}-release" suffix='tar.bz2' ]
 require cmake python [ blacklist="2 3.9" multibuild=false with_opt=true ]
 require lua [ multibuild=false whitelist="5.2 5.3 5.4" ]
 
@@ -16,10 +17,7 @@ a description, and the like. There is also a library API,
 permitting advanced developers to manage such transactions
 from programming languages such as C or Python.
 "
-HOMEPAGE="https://rpm.org"
-DOWNLOADS="http://ftp.rpm.org/releases/${PN}-$(ever range 1-2).x/${PNV}.tar.bz2"
-
-REMOTE_IDS="github:rpm-software-management/rpm"
+HOMEPAGE+=" https://rpm.org"
 
 LICENCES="|| ( GPL-2 LGPL-2 )"
 SLOT="0"
