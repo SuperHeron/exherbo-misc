@@ -16,7 +16,6 @@ PLATFORMS="~amd64"
 MYOPTIONS=""
 
 DEPENDENCIES="
-    build:
     build+run:
         dev-libs/libglvnd
         media-libs/nv-codec-headers[>=11.1.5.1]
@@ -24,4 +23,6 @@ DEPENDENCIES="
         x11-libs/libva[>=1.8.0]
         media-plugins/gst-plugins-bad:1.0
 "
+
+RESTRICT="test" # Needs /dev/dri
 
